@@ -1,0 +1,435 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  /* border: 1px solid #e06020; */
+}
+
+:root {
+  --primary-blue: #3a3a6d;
+  --secondary-orange: #ff6f2c;
+  --light-grey: #f0f0f0;
+  --text-color: #ffffff;
+  --dark-text: #333;
+}
+
+.navbar {
+  width: 100%;
+  height: auto;
+  background-color: var(--light-grey);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 1.25rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo-container {
+  width: fit-content;
+  height: auto;
+}
+
+.logo-container h1 {
+  font-size: clamp (1rem, 3vw, 5rem);
+  font-weight: 700;
+  color: var(--secondary-orange);
+}
+
+.menu-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.menu-container a {
+  text-decoration: none;
+  color: var(--dark-text);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.menu-container a:hover {
+  color: var(--secondary-orange);
+}
+
+.cta-container {
+  width: fit-content;
+  height: auto;
+}
+.cta-container button {
+  background-color: var(--secondary-orange);
+  color: var(--text-color);
+  border: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.cta-container button:hover {
+  background-color: #e06020;
+}
+
+.hero-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2rem;
+}
+
+.hero-section {
+  background-color: var(--primary-blue);
+  color: var(--text-color);
+  padding: 6.25rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-image: url(./Images/zoshua-colah-q5Xmf0fg5s0-unsplash.jpg);
+  background-size: cover;
+  background-position: center bottom;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.container {
+  width: fit-content;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2rem;
+  margin-bottom: 3.125rem;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.625rem;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 1.875rem;
+}
+
+.hero-buttons .btn {
+  width: fit-content;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 0 10px;
+}
+
+.hero-buttons .primary-btn {
+  background-color: var(--secondary-orange);
+  color: var(--text-color);
+}
+
+.hero-buttons .primary-btn:hover {
+  background-color: #e06020;
+}
+
+.hero-buttons .secondary-btn {
+  background-color: transparent;
+  color: var(--text-color);
+  border: 1px solid var(--text-color);
+}
+
+.hero-buttons .secondary-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.search-bar-container {
+  width: 100%;
+  height: auto;
+  margin-top: 5.5rem;
+  /* margin: 3rem auto 2rem; */
+  /* position: absolute; */
+  /* bottom: -8rem; */
+  /* left: 50%; */
+  /* transform: translateX(-50%); */
+  /* z-index: 2; */
+}
+
+.search-bar {
+  background-color: var(--primary-blue);
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  width: fit-content;
+  /* margin: 0 auto; */
+}
+
+.search-bar .search-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-color);
+  font-size: 15px;
+}
+
+.search-bar .search-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-bar .search-input:focus {
+  outline: none;
+  border-color: var(--secondary-orange);
+}
+
+.find-now-btn {
+  width: fit-content;
+  height: auto;
+  background-color: var(--secondary-orange);
+  color: var(--text-color);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.search-bar .find-now-btn:hover {
+  background-color: #e06020;
+}
+
+.content-page {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  column-gap: 3rem;
+  justify-content: center;
+  padding-top: 2rem;
+}
+
+.card-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  column-gap: 1.5rem;
+  justify-content: space-evenly;
+  padding: 2rem;
+}
+
+.travel-card {
+  width: 33%;
+  height: auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.travel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card-image {
+  width: 100%;
+  height: 300px; /* Fixed height for images */
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid #eee;
+  /* Example background images - uncomment and replace with your own */
+  background-image: url("/Images/Italy.jpg");
+}
+
+/* Specific images for each card */
+.card-container .travel-card:nth-child(1) .card-image {
+  background-image: url("/Images/Paris.jpg");
+}
+
+.card-container .travel-card:nth-child(2) .card-image {
+  background-image: url("/Images/Japan.jpg");
+}
+
+.card-content {
+  padding: 25px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.destination-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 5px;
+  line-height: 1.2;
+}
+
+.destination-subtitle {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.details-section,
+.attractions-section,
+.other-details-section {
+  margin-bottom: 20px;
+}
+
+.details-section h4,
+.attractions-section h4,
+.other-details-section h4 {
+  font-size: 1.1rem;
+  color: #34495e;
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: 2px solid var(--secondary-orange); /* Accent color */
+  display: inline-block;
+  padding-bottom: 5px;
+  font-weight: 600;
+}
+
+.details-section p,
+.other-details-section p {
+  font-size: 0.95em;
+  color: #555;
+  line-height: 1.6;
+}
+
+.attractions-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.attractions-section li {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.attractions-section li::before {
+  content: "•";
+  color: var(--secondary-orange); /* Accent color */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: bold;
+}
+
+.learn-more-btn {
+  display: inline-block;
+  background-color: var(--secondary-orange); /* Accent color */
+  color: #ffffff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  align-self: flex-start; /* Aligns button to the left */
+  margin-top: auto; /* Pushes button to the bottom of the card content */
+}
+
+.learn-more-btn:hover {
+  background-color: #e06020; /* Darker accent on hover */
+  transform: translateY(-2px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1140px) {
+  .card-container {
+    padding: 15px;
+  }
+
+  .travel-card {
+    max-width: 400px; /* Constrain single cards on smaller screens */
+    margin: 0 auto;
+  }
+
+  .card-image {
+    height: 180px;
+  }
+
+  .destination-title {
+    font-size: 1.6rem;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-container {
+    padding: 0.5rem;
+  }
+
+  .travel-card {
+    max-width: 350px; /* Constrain single cards on smaller screens */
+    margin: 0 auto;
+    flex-direction: column;
+    flex-wrap: wrap;
+    row-gap: 1.5rem;
+  }
+
+  .card-image {
+    height: 180px;
+  }
+
+  .destination-title {
+    font-size: 1.6rem;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+}
